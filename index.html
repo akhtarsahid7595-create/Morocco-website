@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mr. Brico-Rapid – Plombier Professionnel à Safi | 24h/24</title>
+  <meta name="description" content="Plombier professionnel à Safi – réparations de fuites, installations, urgences 24h/24. Appelez Mr. Brico-Rapid, noté 4.9★ sur Google." />
+  <meta name="keywords" content="plombier Safi, plomberie urgence Safi, réparation fuite Safi, sباكة آسفي, plombier Maroc" />
+  <meta property="og:title" content="Mr. Brico-Rapid – Plombier 24h/24 à Safi" />
+  <meta property="og:description" content="Service de plomberie rapide et fiable à Safi. Disponible 24h/24, 7j/7." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Noto+Kufi+Arabic:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" type="image/png" href="logo.png" />
+</head>
+<body>
+
+<!-- ===================== HEADER ===================== -->
+<header class="header" id="header">
+  <div class="container header-inner">
+    <div class="logo">
+      <div class="logo-icon-wrap">
+        <img src="logo.png" alt="Mr. Brico-Rapid Logo" class="brand-logo" />
+      </div>
+      <div class="logo-text">
+        <span class="logo-name">Mr. Brico-Rapid</span>
+        <span class="logo-tagline fr-text">Plomberie Professionnelle</span>
+        <span class="logo-tagline ar-text">سباكة احترافية</span>
+      </div>
+    </div>
+
+    <nav class="nav-menu" id="navMenu">
+      <a href="#services" class="nav-link"><span class="fr-text">Services</span><span class="ar-text">الخدمات</span></a>
+      <a href="#process" class="nav-link"><span class="fr-text">Processus</span><span class="ar-text">كيف نعمل</span></a>
+      <a href="#gallery" class="nav-link"><span class="fr-text">Galerie</span><span class="ar-text">معرض</span></a>
+      <a href="#faq" class="nav-link"><span class="fr-text">FAQ</span><span class="ar-text">الأسئلة</span></a>
+      <a href="#avis" class="nav-link"><span class="fr-text">Avis</span><span class="ar-text">آراء</span></a>
+      <a href="#contact" class="nav-link"><span class="fr-text">Contact</span><span class="ar-text">تواصل</span></a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="lang-toggle" id="langToggle" onclick="toggleLang()" aria-label="Switch language">
+        <span class="fr-text">عربي</span>
+        <span class="ar-text">FR</span>
+      </button>
+      <a href="tel:+212664413108" class="btn-call-header">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.63A2 2 0 012 .18h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 14.92z"/></svg>
+        <span class="fr-text">Appeler</span>
+        <span class="ar-text">اتصل</span>
+      </a>
+      <button class="hamburger" id="hamburger" onclick="toggleMenu()" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ===================== HERO ===================== -->
+<section class="hero" id="home">
+  <div class="hero-bg"></div>
+  <div class="container hero-content">
+    <div class="badge-pill reveal">
+      <span class="pulse-dot"></span>
+      <span class="fr-text">Disponible maintenant – 24h/24 – Safi</span>
+      <span class="ar-text">متاح الآن – 24/24 – آسفي</span>
+    </div>
+
+    <h1 class="hero-title reveal">
+      <span class="fr-text">Plomberie Rapide &amp; Fiable<br/><em>à Safi</em></span>
+      <span class="ar-text">سباكة سريعة وموثوقة<br/><em>في آسفي</em></span>
+    </h1>
+
+    <p class="hero-sub reveal">
+      <span class="fr-text">Urgences, installations, rénovations – Intervention rapide garantie.</span>
+      <span class="ar-text">طوارئ، تركيبات، تجديدات – تدخل سريع مضمون.</span>
+    </p>
+
+    <div class="hero-ctas reveal">
+      <a href="tel:+212664413108" class="btn-primary" id="hero-call-btn">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.63A2 2 0 012 .18h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 14.92z"/></svg>
+        <span class="fr-text">📞 Appeler Maintenant</span>
+        <span class="ar-text">📞 اتصل الآن</span>
+      </a>
+      <a href="https://wa.me/212664413108" target="_blank" rel="noopener" class="btn-whatsapp" id="hero-wa-btn">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        <span class="fr-text">💬 WhatsApp</span>
+        <span class="ar-text">💬 واتساب</span>
+      </a>
+    </div>
+
+    <div class="hero-stats reveal">
+      <div class="stat-item">
+        <span class="stat-num">4.9★</span>
+        <span class="stat-label fr-text">sur Google</span>
+        <span class="stat-label ar-text">على جوجل</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item">
+        <span class="stat-num">85+</span>
+        <span class="stat-label fr-text">Avis clients</span>
+        <span class="stat-label ar-text">تقييم عميل</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item">
+        <span class="stat-num">24h</span>
+        <span class="stat-label fr-text">Disponible</span>
+        <span class="stat-label ar-text">متاح</span>
+      </div>
+    </div>
+  </div>
+  <div class="hero-scroll-indicator">
+    <div class="scroll-dot"></div>
+  </div>
+</section>
+
+<!-- ===================== SERVICES ===================== -->
+<section class="section" id="services">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-label fr-text">Ce que nous faisons</span>
+      <span class="section-label ar-text">ما نقدمه</span>
+      <h2 class="section-title">
+        <span class="fr-text">Nos Services</span>
+        <span class="ar-text">خدماتنا</span>
+      </h2>
+      <p class="section-sub fr-text">Des solutions complètes pour tous vos besoins en plomberie</p>
+      <p class="section-sub ar-text">حلول شاملة لجميع احتياجات السباكة</p>
+    </div>
+
+    <div class="services-grid">
+      <div class="service-card reveal">
+        <div class="service-img-container">
+          <img src="service_leak.jpg?v=2" alt="Leak Repair" class="service-real-img" />
+          <div class="service-icon-overlay leak">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v6m0 0C10 11 7 13 7 16a5 5 0 0010 0c0-3-3-5-5-8z"/><path d="M9 21h6"/></svg>
+          </div>
+        </div>
+        <h3 class="service-title">
+          <span class="fr-text">Réparation de Fuites</span>
+          <span class="ar-text">إصلاح التسربات</span>
+        </h3>
+        <p class="service-desc fr-text">Détection et réparation rapide de toutes fuites d'eau, canalisations, robinetterie.</p>
+        <p class="service-desc ar-text">كشف وإصلاح سريع لجميع تسربات المياه والأنابيب والصنابير.</p>
+      </div>
+
+      <div class="service-card reveal">
+        <div class="service-img-container">
+          <img src="service_pipe.jpg?v=2" alt="Pipe Installation" class="service-real-img" />
+          <div class="service-icon-overlay pipe">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="8" width="20" height="4" rx="2"/><path d="M6 8V6a2 2 0 012-2h8a2 2 0 012 2v2"/><path d="M6 12v4a2 2 0 002 2h8a2 2 0 002-2v-4"/></svg>
+          </div>
+        </div>
+        <h3 class="service-title">
+          <span class="fr-text">Installation de Canalisations</span>
+          <span class="ar-text">تركيب الأنابيب</span>
+        </h3>
+        <p class="service-desc fr-text">Installation professionnelle de canalisations neuves pour maisons et entreprises.</p>
+        <p class="service-desc ar-text">تركيب احترافي للأنابيب الجديدة للمنازل والمؤسسات.</p>
+      </div>
+
+      <div class="service-card reveal">
+        <div class="service-img-container">
+          <img src="service_bath.jpg?v=2" alt="Bathroom Renovation" class="service-real-img" />
+          <div class="service-icon-overlay bath">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 17h18v1a3 3 0 01-3 3H6a3 3 0 01-3-3v-1z"/><path d="M3 17V9a2 2 0 012-2h1V5a3 3 0 116 0v2h7a2 2 0 012 2v8"/></svg>
+          </div>
+        </div>
+        <h3 class="service-title">
+          <span class="fr-text">Rénovation Salle de Bain</span>
+          <span class="ar-text">تجديد الحمام</span>
+        </h3>
+        <p class="service-desc fr-text">Transformation complète de votre salle de bain avec des finitions haut de gamme.</p>
+        <p class="service-desc ar-text">تحويل كامل لحمامك بتشطيبات راقية وعصرية.</p>
+      </div>
+
+      <div class="service-card reveal">
+        <div class="service-img-container">
+          <img src="service_emergency.jpg?v=2" alt="Emergency Plumbing" class="service-real-img" />
+          <div class="service-icon-overlay emergency">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+          </div>
+        </div>
+        <h3 class="service-title">
+          <span class="fr-text">Urgence Plomberie 24h</span>
+          <span class="ar-text">طوارئ السباكة 24 ساعة</span>
+        </h3>
+        <p class="service-desc fr-text">Intervention d'urgence rapide, disponible 24h/24, 7 jours sur 7.</p>
+        <p class="service-desc ar-text">تدخل عاجل سريع، متاح 24 ساعة في اليوم، 7 أيام في الأسبوع.</p>
+      </div>
+
+      <div class="service-card reveal">
+        <div class="service-img-container">
+          <img src="service_water.jpg?v=2" alt="Water Heaters" class="service-real-img" />
+          <div class="service-icon-overlay water">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2z"/><path d="M12 8v8m-4-4h8"/></svg>
+          </div>
+        </div>
+        <h3 class="service-title">
+          <span class="fr-text">Chauffe-eau & Sanitaires</span>
+          <span class="ar-text">سخانات المياه والأدوات الصحية</span>
+        </h3>
+        <p class="service-desc fr-text">Installation et réparation de chauffe-eaux, WC, douches et éviers.</p>
+        <p class="service-desc ar-text">تركيب وإصلاح السخانات والمراحيض والدشات والأحواض.</p>
+      </div>
+
+      <div class="service-card reveal">
+        <div class="service-img-container">
+          <img src="service_drain.jpg?v=2" alt="Drain Cleaning" class="service-real-img" />
+          <div class="service-icon-overlay drain">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/><path d="M8 12H4m16 0h-4M12 4v4m0 8v4"/></svg>
+          </div>
+        </div>
+        <h3 class="service-title">
+          <span class="fr-text">Débouchage & Évacuation</span>
+          <span class="ar-text">إصلاح الصرف الصحي</span>
+        </h3>
+        <p class="service-desc fr-text">Débouchage professionnel des canalisations bouchées, fosses septiques.</p>
+        <p class="service-desc ar-text">فتح احترافي للأنابيب المسدودة وخزانات الصرف الصحي.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== WHY US ===================== -->
+<section class="section section-alt" id="why-us">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-label fr-text">Notre différence</span>
+      <span class="section-label ar-text">ما يميزنا</span>
+      <h2 class="section-title">
+        <span class="fr-text">Pourquoi Choisir Mr. Brico-Rapid ?</span>
+        <span class="ar-text">لماذا تختار Mr. Brico-Rapid؟</span>
+      </h2>
+    </div>
+
+    <div class="why-grid">
+      <div class="why-card reveal">
+        <div class="why-img-container">
+          <img src="why_1.jpg?v=2" alt="Ultra-Fast Response" class="why-real-img" />
+        </div>
+        <div class="why-content">
+          <div class="why-number">01</div>
+          <h3><span class="fr-text">Réponse Ultra-Rapide</span><span class="ar-text">استجابة فائقة السرعة</span></h3>
+          <p><span class="fr-text">Nous intervenons en moins de 30 minutes pour toute urgence à Safi.</span><span class="ar-text">نتدخل في أقل من 30 دقيقة لأي طارئ في آسفي.</span></p>
+        </div>
+      </div>
+      <div class="why-card reveal">
+        <div class="why-img-container">
+          <img src="why_2.jpg?v=2" alt="Professional Work" class="why-real-img" />
+        </div>
+        <div class="why-content">
+          <div class="why-number">02</div>
+          <h3><span class="fr-text">Travail Professionnel</span><span class="ar-text">عمل احترافي</span></h3>
+          <p><span class="fr-text">Des artisans qualifiés avec des années d'expérience et des finitions impeccables.</span><span class="ar-text">حرفيون مؤهلون بسنوات من الخبرة وتشطيبات لا تشوبها شائبة.</span></p>
+        </div>
+      </div>
+      <div class="why-card reveal">
+        <div class="why-img-container">
+          <img src="why_3.jpg?v=2" alt="Transparent Pricing" class="why-real-img" />
+        </div>
+        <div class="why-content">
+          <div class="why-number">03</div>
+          <h3><span class="fr-text">Prix Transparents</span><span class="ar-text">أسعار شفافة</span></h3>
+          <p><span class="fr-text">Devis gratuit et honnête, sans surprise. Qualité premium à prix juste.</span><span class="ar-text">عرض أسعار مجاني وصادق بدون مفاجآت. جودة عالية بسعر عادل.</span></p>
+        </div>
+      </div>
+      <div class="why-card reveal">
+        <div class="why-img-container">
+          <img src="why_4.jpg?v=2" alt="Trusted by Clients" class="why-real-img" />
+        </div>
+        <div class="why-content">
+          <div class="why-number">04</div>
+          <h3><span class="fr-text">Confiance de 85+ Clients</span><span class="ar-text">ثقة +85 عميل</span></h3>
+          <p><span class="fr-text">4.9 étoiles sur Google – la preuve de notre excellence et de votre satisfaction.</span><span class="ar-text">4.9 نجوم على جوجل – دليل على تميزنا ورضاكم.</span></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== GALLERY ===================== -->
+<section class="section" id="gallery">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-label fr-text">Avant / Après</span>
+      <span class="section-label ar-text">قبل / بعد</span>
+      <h2 class="section-title">
+        <span class="fr-text">Notre Travail en Images</span>
+        <span class="ar-text">أعمالنا بالصور</span>
+      </h2>
+    </div>
+    <div class="gallery-grid">
+      <div class="gallery-card reveal">
+        <div class="gallery-img-wrap">
+          <img src="gallery1_before.png" alt="Ancienne tuyauterie fuyante" class="gallery-image" />
+          <div class="gallery-badge-top">
+            <span class="badge-before fr-text">Avant</span>
+            <span class="badge-before ar-text">قبل</span>
+          </div>
+        </div>
+        <div class="gallery-label">
+          <p class="fr-text">Fuite ancienne tuyauterie</p>
+          <p class="ar-text">تسرب في أنابيب قديمة</p>
+        </div>
+      </div>
+      <div class="gallery-card reveal">
+        <div class="gallery-img-wrap">
+          <img src="gallery1_after.png" alt="Réparation plomberie propre" class="gallery-image" />
+          <div class="gallery-badge-top">
+            <span class="badge-after fr-text">Après</span>
+            <span class="badge-after ar-text">بعد</span>
+          </div>
+        </div>
+        <div class="gallery-label">
+          <p class="fr-text">Réparation parfaite, tuyaux neufs</p>
+          <p class="ar-text">إصلاح مثالي، أنابيب جديدة</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== PROCESS ===================== -->
+<section class="section section-alt" id="process">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-label fr-text">Comment ça marche</span>
+      <span class="section-label ar-text">كيف نعمل</span>
+      <h2 class="section-title">
+        <span class="fr-text">Notre Processus Rapide</span>
+        <span class="ar-text">خطواتنا السريعة</span>
+      </h2>
+    </div>
+
+    <div class="process-grid">
+      <div class="process-step reveal">
+        <div class="process-icon">01</div>
+        <h3 class="process-title">
+          <span class="fr-text">Appel Express</span>
+          <span class="ar-text">اتصال سريع</span>
+        </h3>
+        <p class="fr-text">Contactez-nous 24h/24. Nous évaluons l'urgence en 2 minutes.</p>
+        <p class="ar-text">اتصل بنا في أي وقت! نقيم الحالة في دقائق.</p>
+      </div>
+      <div class="process-arrow reveal">→</div>
+      <div class="process-step reveal">
+        <div class="process-icon">02</div>
+        <h3 class="process-title">
+          <span class="fr-text">Intervention Rapide</span>
+          <span class="ar-text">تدخل فوري</span>
+        </h3>
+        <p class="fr-text">Déplacement à Safi en moins de 30 minutes avec tout le matériel.</p>
+        <p class="ar-text">نصل إلى أي مكان في آسفي في أقل من 30 دقيقة.</p>
+      </div>
+      <div class="process-arrow reveal">→</div>
+      <div class="process-step reveal">
+        <div class="process-icon">03</div>
+        <h3 class="process-title">
+          <span class="fr-text">Garantie Qualité</span>
+          <span class="ar-text">ضمان الجودة</span>
+        </h3>
+        <p class="fr-text">Réparation soignée et garantie. Nous laissons les lieux propres.</p>
+        <p class="ar-text">إصلاح متقن مع ضمان. نترك المكان نظيفاً كما كان.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FAQ ===================== -->
+<section class="section" id="faq">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-label fr-text">Des questions ?</span>
+      <span class="section-label ar-text">أسئلة شائعة</span>
+      <h2 class="section-title">
+        <span class="fr-text">Foire Aux Questions</span>
+        <span class="ar-text">الأسئلة الشائعة</span>
+      </h2>
+    </div>
+
+    <div class="faq-accordion reveal">
+      <div class="faq-item">
+        <button class="faq-trigger">
+          <span class="fr-text">Intervenez-vous dans tout Safi ?</span>
+          <span class="ar-text">هل تصلون إلى جميع أحياء آسفي؟</span>
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-content">
+          <p class="fr-text">Oui, nous couvrons tous les quartiers de Safi (Bia, Jnanillan, Azib Drai, etc.) 24h/24.</p>
+          <p class="ar-text">نعم، نغطي جميع أحياء آسفي على مدار الساعة.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-trigger">
+          <span class="fr-text">Quel est le prix minimal d'une intervention ?</span>
+          <span class="ar-text">ما هو الحد الأدنى لسعر التدخل؟</span>
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-content">
+          <p class="fr-text">Les tarifs varient selon l'urgence, mais nous restons les moins chers de Safi pour une qualité premium.</p>
+          <p class="ar-text">الأسعار تختلف حسب نوع التدخل، لكننا نقدم أفضل سعر مقابل جودة احترافية.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-trigger">
+          <span class="fr-text">Offrez-vous une garantie sur vos travaux ?</span>
+          <span class="ar-text">هل تقدمون ضماناً على أعمالكم؟</span>
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-content">
+          <p class="fr-text">Toutes nos installations et réparations sont garanties. Votre satisfaction est notre priorité.</p>
+          <p class="ar-text">نعم، جميع أعمالنا مضمونة لراحتكم.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== REVIEWS ===================== -->
+<section class="section section-alt" id="avis">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-label fr-text">Ce que disent nos clients</span>
+      <span class="section-label ar-text">ما يقوله عملاؤنا</span>
+      <h2 class="section-title">
+        <span class="fr-text">4.9 ★ sur Google</span>
+        <span class="ar-text">4.9 ★ على جوجل</span>
+      </h2>
+      <p class="section-sub fr-text">85 avis vérifiés – La confiance de nos clients est notre meilleure récompense</p>
+      <p class="section-sub ar-text">85 تقييم موثق – ثقة عملائنا هي أفضل مكافأة لنا</p>
+    </div>
+
+    <div class="reviews-grid">
+      <div class="review-card reveal">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text fr-text">"Service exceptionnel ! Appel à 2h du matin pour une fuite, Mr. Brico-Rapid est arrivé en 20 minutes. Travail impeccable et prix honnête. Je recommande vivement !"</p>
+        <p class="review-text ar-text">"خدمة استثنائية! اتصلت الساعة 2 صباحاً بسبب تسرب، وصل Mr. Brico-Rapid في 20 دقيقة. عمل لا تشوبه شائبة وسعر عادل. أنصح به بشدة!"</p>
+        <div class="review-author">
+          <div class="reviewer-avatar">K</div>
+          <div>
+            <strong>Karim B.</strong>
+            <span class="fr-text">Safi, Maroc</span>
+            <span class="ar-text">آسفي، المغرب</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="review-card reveal">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text fr-text">"Rénovation complète de ma salle de bain. Résultat sublime, délais respectés, équipe très professionnelle. Le meilleur plombier à Safi sans hésitation !"</p>
+        <p class="review-text ar-text">"تجديد كامل للحمام. النتيجة رائعة، المواعيد محترمة، فريق محترف جداً. أفضل سباك في آسفي بدون تردد!"</p>
+        <div class="review-author">
+          <div class="reviewer-avatar">F</div>
+          <div>
+            <strong>Fatima Z.</strong>
+            <span class="fr-text">Safi, Maroc</span>
+            <span class="ar-text">آسفي، المغرب</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="review-card reveal">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text fr-text">"Très satisfait du service. Débouchage rapide, propre et efficace. Le technicien était poli et compétent. Je ferai de nouveau appel à eux sans hésiter."</p>
+        <p class="review-text ar-text">"راضٍ جداً عن الخدمة. فتح السدة سريع ونظيف وفعال. الفني كان مهذباً وكفؤاً. سأتصل بهم مرة أخرى دون تردد."</p>
+        <div class="review-author">
+          <div class="reviewer-avatar">Y</div>
+          <div>
+            <strong>Youssef M.</strong>
+            <span class="fr-text">Safi, Maroc</span>
+            <span class="ar-text">آسفي، المغرب</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="google-badge reveal">
+      <div class="google-badge-inner">
+        <svg width="24" height="24" viewBox="0 0 24 24"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg>
+        <div>
+          <div class="google-rating">4.9 / 5.0</div>
+          <div class="google-reviews fr-text">Basé sur 85 avis Google</div>
+          <div class="google-reviews ar-text">بناءً على 85 تقييم على جوجل</div>
+        </div>
+        <div class="google-stars">★★★★★</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== CONTACT ===================== -->
+<section class="section" id="contact">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-label fr-text">Parlons de votre projet</span>
+      <span class="section-label ar-text">تحدث عن مشروعك</span>
+      <h2 class="section-title">
+        <span class="fr-text">Contactez-Nous</span>
+        <span class="ar-text">تواصل معنا</span>
+      </h2>
+    </div>
+
+    <div class="contact-grid">
+      <div class="contact-info reveal">
+        <a href="tel:+212664413108" class="contact-item" id="contact-call">
+          <div class="contact-icon-wrap call">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.63A2 2 0 012 .18h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 14.92z"/></svg>
+          </div>
+          <div>
+            <span class="contact-label fr-text">Téléphone / WhatsApp</span>
+            <span class="contact-label ar-text">هاتف / واتساب</span>
+            <strong>+212 6 64 41 31 08</strong>
+          </div>
+        </a>
+
+        <a href="https://wa.me/212664413108" target="_blank" rel="noopener" class="contact-item" id="contact-wa">
+          <div class="contact-icon-wrap wa">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          </div>
+          <div>
+            <span class="contact-label fr-text">Message WhatsApp</span>
+            <span class="contact-label ar-text">رسالة واتساب</span>
+            <strong>wa.me/212664413108</strong>
+          </div>
+        </a>
+
+        <div class="contact-item">
+          <div class="contact-icon-wrap loc">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </div>
+          <div>
+            <span class="contact-label fr-text">Adresse</span>
+            <span class="contact-label ar-text">العنوان</span>
+            <strong>51 rue Fqih Jnanillan, Safi, Maroc</strong>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="contact-icon-wrap clock">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          </div>
+          <div>
+            <span class="contact-label fr-text">Horaires</span>
+            <span class="contact-label ar-text">ساعات العمل</span>
+            <strong class="fr-text">Disponible 24h/24 – 7j/7</strong>
+            <strong class="ar-text">متاح 24/24 – 7 أيام في الأسبوع</strong>
+          </div>
+        </div>
+
+        <div class="contact-ctas">
+          <a href="tel:+212664413108" class="btn-primary" id="contact-call-btn">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.63A2 2 0 012 .18h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 14.92z"/></svg>
+            <span class="fr-text">Appeler Maintenant</span>
+            <span class="ar-text">اتصل الآن</span>
+          </a>
+          <a href="https://wa.me/212664413108" target="_blank" rel="noopener" class="btn-whatsapp" id="contact-wa-btn">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            <span class="fr-text">WhatsApp</span>
+            <span class="ar-text">واتساب</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="map-wrap reveal">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3361.2!2d-9.2372!3d32.2994!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xda7b6f49f0f0f0f%3A0x0!2z51 rue Fqih Jnanillan%2C Safi!5e0!3m2!1sfr!2sma!4v1234567890"
+          width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+          title="Localisation Mr. Brico-Rapid Safi">
+        </iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <div class="logo-icon small">
+        <svg width="24" height="24" viewBox="0 0 32 32" fill="none">
+          <path d="M16 2C16 2 8 10 8 18C8 22.4 11.6 26 16 26C20.4 26 24 22.4 24 18C24 10 16 2 16 2Z" fill="#2a7fca"/>
+          <circle cx="16" cy="18" r="4" fill="white" opacity="0.5"/>
+        </svg>
+      </div>
+      <span class="footer-name">Mr. Brico-Rapid</span>
+    </div>
+    <p class="footer-copy fr-text">© 2025 Mr. Brico-Rapid – Plomberie Professionnelle à Safi, Maroc</p>
+    <p class="footer-copy ar-text">© 2025 Mr. Brico-Rapid – سباكة احترافية في آسفي، المغرب</p>
+    <div class="footer-links">
+      <a href="tel:+212664413108" class="fr-text">Appeler</a>
+      <a href="tel:+212664413108" class="ar-text">اتصل</a>
+      <span>·</span>
+      <a href="https://wa.me/212664413108" target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+  </div>
+</footer>
+
+<!-- ===================== FLOATING WIDGETS ===================== -->
+<a href="https://wa.me/212664413108" target="_blank" rel="noopener" class="fab-whatsapp" id="fab-wa" aria-label="WhatsApp">
+  <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  <span class="fab-label fr-text">WhatsApp</span>
+  <span class="fab-label ar-text">واتساب</span>
+</a>
+
+<a href="tel:+212664413108" class="fab-call" id="fab-call" aria-label="Appeler">
+  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.63A2 2 0 012 .18h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 14.92z"/></svg>
+</a>
+
+<!-- Schema.org JSON-LD -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Plumber",
+  "name": "Mr. Brico-Rapid",
+  "image": "logo.png",
+  "telephone": "+212664413108",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "51 rue Fqih Jnanillan",
+    "addressLocality": "Safi",
+    "addressCountry": "MA"
+  },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.9",
+    "reviewCount": "85"
+  },
+  "openingHours": "Mo-Su 00:00-23:59",
+  "priceRange": "$$",
+  "description": "Plombier professionnel à Safi, disponible 24h/24 pour urgences, réparations et installations."
+}
+</script>
+
+<script src="main.js"></script>
+</body>
+</html>
